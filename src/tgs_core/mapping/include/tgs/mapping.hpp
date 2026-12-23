@@ -1,4 +1,5 @@
 #pragma once
+#include <cstddef>
 #include "tgs/core.hpp"
 namespace tgs {
 // Local PCA over the original 3D KNN32 observations, with unsigned normals.
