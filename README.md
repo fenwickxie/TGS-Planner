@@ -47,7 +47,7 @@ The video shows four runs at 2× speed using onboard video, LiDAR scans, and pat
 White dashed lines show recorded global paths, green lines show local plans, and purple lines show executed trajectories.
 Open [`docs/index.html`](docs/index.html) locally for playback controls and chapter selection.
 
-[Paper (arXiv)](https://arxiv.org/abs/2612.26670) · [Real-world samples](examples/real_world/) · [Standalone `.tgs` viewer](tools/tgs_viewer/) · [Engineering profiles](docs/ENGINEERING.md) · [ROS guide](docs/ROS_GUIDE.md) · [SLAM import](docs/SLAM_GUIDE.md) · [Results](docs/RESULTS.md) · [Validation](docs/VALIDATION.md) · [Citation](#citation)
+[Paper (arXiv)](https://arxiv.org/abs/2612.26670) · [Real-world samples](examples/real_world/) · [Standalone `.tgs` viewer](tools/tgs_viewer/) · [Run guide: simulation and real robot](docs/RUN_GUIDE.zh-CN.md) · [Engineering profiles](docs/ENGINEERING.md) · [ROS guide](docs/ROS_GUIDE.md) · [SLAM import](docs/SLAM_GUIDE.md) · [Results](docs/RESULTS.md) · [Validation](docs/VALIDATION.md) · [Citation](#citation)
 
 ## Quick Start
 
