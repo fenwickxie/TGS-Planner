@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 558" role="img" aria-labelledby="title desc">
+  <title id="title">多层选高、缺口补全、足迹净空与射线穿越</title>
+  <desc id="desc">四个独立示意，不按统一比例。蓝色是测量，绿色是选中或安全路径，橙色是推断，红色是需拒绝或继续验证的证据。</desc>
+  <rect width="960" height="558" rx="15" fill="#f8fafc"/>
+  <g stroke="#cedbe7" fill="white">
+    <rect x="12" y="12" width="462" height="261" rx="12"/><rect x="486" y="12" width="462" height="261" rx="12"/>
+    <rect x="12" y="285" width="462" height="261" rx="12"/><rect x="486" y="285" width="462" height="261" rx="12"/>
+  </g>
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#19354e" font-size="16">
+    <g font-weight="bold" font-size="19">
+      <text x="32" y="44">A　纵剖面 · 选择经过的高度分支</text>
+      <text x="506" y="44">B　纵剖面 · 端点定高，轨迹定形</text>
+      <text x="32" y="318">C　俯视 · 中心可走不代表足迹可走</text>
+      <text x="506" y="318">D　纵剖面 · 射线穿过预期地面</text>
+    </g>
+    <g stroke="#3975b7" stroke-width="6" fill="none">
+      <path d="M42 180H132M145 152H235M248 124H338M351 96H441M42 221H441"/>
+      <path d="M518 213H614M820 173H914"/>
+      <path d="M520 451H690V499H867V451H918"/>
+    </g>
+    <g fill="none" stroke-width="2.5" stroke-dasharray="6 5">
+      <path stroke="#64748b" d="M86 94L395 54M86 94V180M614 119L820 79M614 213L820 173M614 119V213M820 79V173"/>
+      <path stroke="#b83242" d="M189 152L292 221M690 451H867"/>
+    </g>
+    <path d="M86 180L189 152 292 124 395 96" fill="none" stroke="#00836c" stroke-width="4"/>
+    <g fill="#00836c">
+      <circle cx="86" cy="180" r="7"/><circle cx="189" cy="152" r="7"/><circle cx="292" cy="124" r="7"/><circle cx="395" cy="96" r="7"/>
+    </g>
+    <text x="46" y="137">H₀</text><text x="126" y="77">采集轨迹</text>
+    <text x="274" y="183" fill="#b83242">跨层跳变</text><text x="47" y="249">下层回波仍在，不等于本段地面</text>
+    <path d="M530 122L614 119 662 93 716 78 762 80 820 79 911 71" fill="none" stroke="#00836c" stroke-width="3"/>
+    <path d="M614 213L662 187 716 172 762 174 820 173" fill="none" stroke="#d97706" stroke-width="5"/>
+    <path d="M716 78V99M716 172V193" stroke="#b83242" stroke-width="3"/>
+    <text x="729" y="115" fill="#b83242">偏差 δ</text><text x="525" y="107">传感器</text>
+    <text x="540" y="242">实测 L</text><text x="678" y="221" fill="#a24e00">推断段</text><text x="840" y="202">实测 R</text>
+    <path d="M46 508V354H441V440H156V508Z" fill="#e1efff" stroke="#3975b7" stroke-width="2"/>
+    <path d="M100 501V397H430" fill="none" stroke="#00836c" stroke-width="4"/>
+    <path d="M100 501L165 427H430" fill="none" stroke="#b83242" stroke-width="3" stroke-dasharray="7 4"/>
+    <circle cx="100" cy="397" r="31" stroke="#00836c" fill="#00836c" fill-opacity=".15" stroke-width="2"/>
+    <circle cx="165" cy="427" r="31" stroke="#b83242" fill="#b83242" fill-opacity=".14" stroke-width="2"/>
+    <text x="236" y="385" fill="#006957">留足转角余量</text><text x="217" y="472" fill="#b83242">圆盘越界</text><text x="350" y="509">临空区</text>
+    <path d="M553 355L829 499" stroke="#b83242" stroke-width="3"/>
+    <circle cx="553" cy="355" r="6" fill="#19354e"/><circle cx="829" cy="499" r="6" fill="#b83242"/>
+    <circle cx="737" cy="451" r="7" fill="white" stroke="#b83242" stroke-width="3"/>
+    <text x="571" y="354">o：传感器</text><text x="751" y="437" fill="#b83242">c：穿越点</text>
+    <text x="730" y="528">p：深回波</text><text x="522" y="480">实测坑沿</text>
+    <text x="789" y="384">虚线：先验</text>
+  </g>
+</svg>

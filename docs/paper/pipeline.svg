@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">从历史轨迹到实时绕障的三阶段数据流</title>
+  <desc id="desc">建图提供表面给规划和融合，规划给融合提供参考路线，实时扫描经校正后输出给外部局部规划器。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#475569"/></marker>
+  </defs>
+  <rect width="960" height="420" rx="16" fill="#f8fafc"/>
+  <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" fill="#172b40" text-anchor="middle">
+    <g stroke="#168078" fill="#d9f5ef">
+      <rect x="126" y="26" width="178" height="72" rx="9"/><rect x="350" y="26" width="190" height="72" rx="9"/>
+      <rect x="586" y="26" width="170" height="72" rx="9"/><rect x="800" y="26" width="136" height="72" rx="9"/>
+    </g>
+    <g stroke="#3b67b8" fill="#e0ebff">
+      <rect x="126" y="164" width="178" height="72" rx="9"/><rect x="350" y="164" width="190" height="72" rx="9"/>
+      <rect x="586" y="164" width="170" height="72" rx="9"/>
+    </g>
+    <g stroke="#b6670b" fill="#fff1d6">
+      <rect x="126" y="314" width="178" height="76" rx="9"/><rect x="350" y="314" width="190" height="76" rx="9"/>
+      <rect x="586" y="314" width="170" height="76" rx="9"/><rect x="800" y="314" width="136" height="76" rx="9"/>
+    </g>
+    <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M304 62H348"/><path d="M540 62H584"/><path d="M756 62H798"/>
+      <path d="M304 200H348"/><path d="M540 200H584"/>
+      <path d="M868 98V130H445V162"/><path d="M868 130V283H492V312"/>
+      <path d="M671 236V258H399V312"/>
+      <path d="M304 352H348"/><path d="M540 352H584"/><path d="M756 352H798"/>
+    </g>
+    <g font-weight="bold">
+      <text x="63" y="68" fill="#08655e">离线建图</text><text x="63" y="206" fill="#2652a0">全局规划</text><text x="63" y="358" fill="#944900">逐帧融合</text>
+    </g>
+    <text x="215" y="56">历史点云 P</text><text x="215" y="81">传感器轨迹 T</text>
+    <text x="445" y="56">地面先验 · 梯段选层</text><text x="445" y="81">拟合与有界补全</text>
+    <text x="671" y="56">障碍标签</text><text x="671" y="81">接缝与台阶连接</text>
+    <text x="868" y="56">先验表面</text><text x="868" y="81">.tgs</text>
+    <text x="215" y="194">起终点</text><text x="215" y="219">足迹半径 · 容差</text>
+    <text x="445" y="194">支撑与净空检查</text><text x="445" y="219">边界代价 · A*</text>
+    <text x="671" y="194">捷径复核</text><text x="671" y="219">支撑面路线</text>
+    <text x="215" y="346">实时扫描与原点</text><text x="215" y="371">机身位姿 · 时间</text>
+    <text x="445" y="346">路线关联 · 漂移校正</text><text x="445" y="371">踏面与立面 · 射线</text>
+    <text x="671" y="346">障碍与禁入点</text><text x="671" y="371">机身参考路径</text>
+    <text x="868" y="346">外部局部规划</text><text x="868" y="371">与运动控制</text>
+    <text x="560" y="252" font-size="14" fill="#2652a0">沿哪条路走</text>
+    <text x="680" y="305" font-size="14" fill="#08655e">预期哪里有地面</text>
+  </g>
+</svg>
